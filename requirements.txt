@@ -1,0 +1,11 @@
+Flask>=2.3.3
+Flask-Cors>=4.0.1
+python-dotenv>=1.0.1
+google-generativeai>=0.3.0
+email-validator>=2.3.0
+opencv-python-headless
+numpy
+requests
+gunicorn
+pyzbar
+pyspellchecker
